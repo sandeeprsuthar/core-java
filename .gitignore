@@ -1,0 +1,25 @@
+# Compiled output
+out/
+bin/
+build/
+target/
+*.class
+*.jar
+
+# Files created when running unit 9 / unit 10 programs
+output/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# NetBeans
+nbproject/private/
+nbbuild/
+dist/
+nb-configuration.xml
+nbactions.xml
+
+# OS files
+.DS_Store
+Thumbs.db

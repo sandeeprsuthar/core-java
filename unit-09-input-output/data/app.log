@@ -1,0 +1,14 @@
+2026-12-01 09:00:01 INFO  [main] Application started on port 8080
+2026-12-01 09:00:05 INFO  [db] Connected to MySQL ajt_db
+2026-12-01 09:12:44 WARN  [auth] Failed login for user 'admin' from 10.0.0.15
+2026-12-01 09:12:51 WARN  [auth] Failed login for user 'admin' from 10.0.0.15
+2026-12-01 09:13:02 ERROR [auth] Account 'admin' locked after 3 failed attempts
+2026-12-01 10:01:17 INFO  [order] Order 4521 placed by user 'priya'
+2026-12-01 10:01:18 ERROR [payment] Gateway timeout for order 4521
+2026-12-01 10:02:30 INFO  [order] Order 4521 retried successfully
+2026-12-01 11:45:09 ERROR [db] Connection pool exhausted (max 20)
+2026-12-01 11:45:10 ERROR [payment] Gateway timeout for order 4533
+2026-12-01 12:00:00 INFO  [scheduler] Nightly report generated
+2026-12-01 13:20:41 WARN  [disk] Disk usage at 85%
+2026-12-01 14:05:55 ERROR [payment] Gateway timeout for order 4540
+2026-12-01 15:30:12 INFO  [main] Health check OK
